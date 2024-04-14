@@ -6,7 +6,7 @@ Tactics Engine is a framework for creating 2D grid based tactile combat scenario
 
 ## Hero
 
-A player controlled character: [Hero.md](./Hero)
+A player controlled character: [Hero](./Hero)
 
 ## Scenario
 
