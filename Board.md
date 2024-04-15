@@ -15,7 +15,7 @@
 * A figure has a width and a height
 * A figure has a Position (X, Y) representing the top left tile that is occupied by the figure
 
-![Figure Size](imgs/FigureSizes.png)
+![Figure Size](imgs/FiguresExample.png)
 
 
 
