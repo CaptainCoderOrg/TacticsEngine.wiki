@@ -2,6 +2,13 @@
 
 * The board represents a 2D area of *tiles* that can be occupied by *figures* and *props*.
 
+## Position
+
+* A Position has an X and Y coordinate (no Z / height dimension)
+* Below is a diagram of positions to board coordinates
+
+![Board Coordinate Declaration](imgs/BoardCoordinateDeclaration.png)
+
 ## Tile
 * A tile may contain up to 1 figure
 * A tile may contain up to 1 prop
