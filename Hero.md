@@ -1,11 +1,21 @@
 # Hero
 
+## Hero Card
+
+A Hero Card defines the starting stats of a Hero
+
 * A Hero is a player controlled character.
 * A Hero has Base Armor
 * A Hero has Base Energy
 * A Hero has Base Health
 * A Hero has Base Speed
-* A Hero has Sk
+* Martial Prowess
+* Ranged Prowess
+* Magic Prowess
+* [Abilities](Abilities.md)
+* Melee Skills
+* Cunning Skills
+* Mystical Skills
 
 ## Equipment
 
